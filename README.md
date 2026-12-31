@@ -1,6 +1,6 @@
 # IT Ticket Analysis & Resolution Assistant
 
-An AI-powered IT Ticket Analysis and Resolution Assistant built by Team Optimizers for the HCLTech Hackathon. It combines a FastAPI RAG backend—featuring evidence-gated retrieval, priority assessment, cited resolution steps, and analyst outcome tracking—with a React/Vite Ticket Desk frontend.
+I built this personal project to help IT support analysts triage tickets and find resolution steps they can check against the source. The FastAPI backend assesses ticket priority, searches for relevant evidence, and recommends steps when that evidence supports them. In Ticket Desk, the React frontend built with Vite, analysts can review the cited steps and record what worked.
 
 ## Run on Localhost
 
